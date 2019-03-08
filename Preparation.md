@@ -34,15 +34,19 @@ env.render() #return game frame
 ```
 import gym
 import scipy.io as sio
+import matplotlib.pyplot as plt
 env = gym.make('IceHockey-v0')
 x = env.reset() #return array[210,160,3]
 data = x.reshape(3,-1)
-a = {'x':data[0,:],'y':data[1,:],'z':data[2,:]}
+#data = x.transpose(2,0,1).reshape(3,-1)
+a = {'x':data[0],'y':data[1],'z':data[2]}
 sio.savemat('/*YOUROWNPATH*/iceHockey.mat',a)
 env.render() #return game frame 
 ```
 
 ### Display img on Matlab
 ```
-
+A = [x;y;z]
+B = permute(reshape(A,3,160,210),[3,2,1])
+imshow(B)
 ```
