@@ -2,7 +2,7 @@
 [Website](https://www.anaconda.com/distribution/#download-section) (Follow the instruction from this link)
 
 # Set Up via Anaconda
-Open the "Environments", click the "Play" button, then click the  
+Open the "Environments", click the "Play" button, then click the ▶️ to go to "Terminal": 
 ## pip
 ```
 pip install gym
