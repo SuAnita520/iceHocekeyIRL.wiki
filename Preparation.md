@@ -12,6 +12,7 @@ Pip install pygame
 pip install box2d
 pip install box2d-py
 ```
+The packages installed by "pip" are in _/Applications/anaconda3/lib/python3.6/site-packages_
 ## conda
 ```
 conda install -c akode gym
