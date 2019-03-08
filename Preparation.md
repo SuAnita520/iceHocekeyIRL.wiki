@@ -7,8 +7,9 @@ Open the "Environments", click the "Play" button, then click the ▶️ to go to
 ```
 pip install gym
 Pip install gym_recording
-pip install -e '.[atari]' 
+pip install -e '.[atari]' #or: pip install gym[atari]
 Pip install pygame
+pip install mat4py #convert python data to Matlab data
 pip install box2d
 pip install box2d-py
 ```
@@ -21,4 +22,27 @@ conda install -c conda-forge opencv
 ## brew
 ```
 brew install swig
+```
+# Test
+```
+import gym
+env = gym.make('IceHockey-ram-v0')
+env.reset() #return 128 ram elements
+env.render() #return game frame
+```
+
+```
+import gym
+import scipy.io as sio
+env = gym.make('IceHockey-v0')
+x = env.reset() #return array[210,160,3]
+data = x.reshape(3,-1)
+a = {'x':data[0,:],'y':data[1,:],'z':data[2,:]}
+sio.savemat('/*YOUROWNPATH*/iceHockey.mat',a)
+env.render() #return game frame 
+```
+
+### Display img on Matlab
+```
+
 ```
