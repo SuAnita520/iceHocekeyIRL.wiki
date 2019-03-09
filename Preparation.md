@@ -23,6 +23,7 @@ conda install -c conda-forge opencv
 ```
 brew install swig
 ```
+_You could install other packages according to errors returned_
 # Test
 ```
 import gym
