@@ -31,5 +31,7 @@ Fire, None
   *  a size F array of starting reward weights (Random)
 
 > n epochs: how many times (int) to perform gradient descent steps
+
 > horizon: the finite time horizon (int) of the problem for calculating state frequencies
+
 > learning rate: a multiplicative factor (float) that determines gradient step size
