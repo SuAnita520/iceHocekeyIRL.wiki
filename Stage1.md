@@ -1,9 +1,13 @@
 # Steps
 1. retrieve raw Gym videos by "**GetVideos**"
-2. extract features from raw videos by "**ExtractFeatures**"
-3. train an image self-learning model by "**LearnVideos**"
-4. visualise training results by "**ViewVideoModels**"
+2. train a self-learning model by "**LearnVideos**"
+3. visualise training results by "**ViewVideoModels**"
 ***
 
 ## Step 1
+### SavedVideo
+- [ ] collect video clips in a given folder path
+- [ ] convert the videos into np array
 
+### LiveVideo
+- [ ] extract video frames and convert them into np array by **openCV** in real-time
