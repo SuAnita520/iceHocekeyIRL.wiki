@@ -14,3 +14,9 @@
 
 ### Test
 x = GetVideos(0,"",0)
+
+## Step 2
+- [ ] ResNet Architecture
+
+## Step 3
+- [ ] Display features clusters via t-SNE 
