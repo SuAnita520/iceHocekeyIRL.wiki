@@ -16,7 +16,7 @@
 x = GetVideos(0,"",0)
 
 ## Step 2
-- [ ] ResNet Architecture
+- [ ] ResNet Architecture(Autoencoder)
 
 ## Step 3
 - [ ] Display features clusters via t-SNE 
