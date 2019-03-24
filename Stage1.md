@@ -13,7 +13,10 @@
 - [ ] extract video frames and convert them into np array by **openCV** in real-time
 
 ### Test
+```
+from Stage1 import *
 x = GetVideos(0,"",0)
+```
 
 ## Step 2
 - [ ] ResNet Architecture(Autoencoder) by Tensorflow
