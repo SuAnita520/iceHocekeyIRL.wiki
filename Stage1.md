@@ -7,10 +7,9 @@
 ## Step 1
 ### SavedVideo
 - [x] collect video clips in a given folder path
-* 24.Mar: 5D matrix [R,G,B,160,210,_k_-Frames,_n_-Videos]
+* 24.Mar: 4D matrix [R,G,B,160,210,_k_-Frames]
   * Lanczos ?(Image resize [Ref](https://superuser.com/questions/375718/which-resize-algorithm-to-choose-for-videos))
-
-- [ ] convert the videos into np array
+- [x] convert the videos into np array
 
 ### LiveVideo
 - [ ] extract video frames and convert them into np array by **openCV** in real-time
@@ -19,6 +18,9 @@
 ```
 from Stage1 import *
 x = GetVideos(0,"",0)
+type(x.videoClips[0])
+cv2.imshow('frame 50', x.videoClips[0][49])
+cv2.waitKey()
 ```
 
 ## Step 2
