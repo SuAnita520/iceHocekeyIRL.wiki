@@ -6,7 +6,10 @@
 
 ## Step 1
 ### SavedVideo
-- [ ] collect video clips in a given folder path
+- [x] collect video clips in a given folder path
+* 24.Mar: 5D matrix [R,G,B,160,210,_k_-Frames,_n_-Videos]
+  * Lanczos ?(Image resize [Ref](https://superuser.com/questions/375718/which-resize-algorithm-to-choose-for-videos))
+
 - [ ] convert the videos into np array
 
 ### LiveVideo
