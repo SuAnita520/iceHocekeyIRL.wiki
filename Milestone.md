@@ -9,8 +9,7 @@
 # Semester 1
 ## Feature Extraction
 - [ ] Try simple CNN(Autoencoder) (1 frame)for feature extraction (March)
-- [ ] Try CNN (multiple frames) for feature extraction (March)
+- [ ] Try CNN (multiple frames) for feature extraction (April)
 - [ ] Use OpenCV to auto capture train videos by OCR? (April) 
 ## Inverse Reinforcement Learning
-- [ ] Markov decision (March)
 - [ ] Link features to Markov decision process to run game (April)
