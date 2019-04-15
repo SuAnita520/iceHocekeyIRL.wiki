@@ -11,9 +11,6 @@
   * Lanczos ?(Image resize [Ref](https://superuser.com/questions/375718/which-resize-algorithm-to-choose-for-videos))
 - [x] convert the videos into np array
 
-### LiveVideo
-- [ ] extract video frames and convert them into np array by **openCV** in real-time
-
 ### Test
 ```
 from Stage1 import *
@@ -24,7 +21,8 @@ cv2.waitKey()
 ```
 
 ## Step 2
-- [ ] ResNet Architecture(Autoencoder) by Tensorflow
+- [ ] Autoencoder by Tensorflow
+
 
 ## Step 3
 - [ ] Display features clusters via t-SNE 
