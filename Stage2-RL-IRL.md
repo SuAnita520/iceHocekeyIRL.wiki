@@ -1,3 +1,10 @@
+* Formulate IRL as a GAN problem: AIRL
+* To get an action in s(state) and in p(stochastic policy 𝛑):learn a reward function f
+* GAN's generator: policy 𝛑 (trained by forward RL)
+* GAN's discriminator: Dθ(s,a)=exp(f) /[exp(f)+𝛑]
+
+*Policy network
+*Reward network
 # IRL Compute a MaxEnt reward function from demonstration trajectories.
 [Reference](https://www.cs.utexas.edu/~sniekum/classes/RL-F17/desc.php)
 
