@@ -3,7 +3,7 @@
 print(deEnv.unwrapped.actions_space) #useless
 ```
 
-#_tkinter
+# _tkinter
 download and install [ActiveTcl](https://www.activestate.com/products/activetcl/tcl-tk-modules/)
 find "wish.app" and run it
 find ruby
