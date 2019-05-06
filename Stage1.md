@@ -32,17 +32,19 @@ Got Json Trace (example):
 {
   "episodes":[
     {
-      "actions":{"__type":"ndarray","shape":[10],"order":"C","dtype":"int64","npyfile":"openaigym.trace.0.50832.ep000000005.bin","npyoff":0,"size":80},
-      "observations":{ "__type":"ndarray","shape":[11,4],"order":"C", "dtype":"float64","npyfile":"openaigym.trace.0.50832.ep000000005.bin","npyoff":80, "size":352},
-      "rewards":{ "__type":"ndarray","shape":[10],"order":"C","dtype":"float64","npyfile":"openaigym.trace.0.50832.ep000000005.bin","npyoff":432,"size":80}
+      "actions":{"__type":"ndarray","shape":[1,0], "order":"C","dtype":"float64","npyfile":"openaigym.trace.0.73364.ep000000000.bin","npyoff":0,"size":0
+      },
+      "observations":[{"__type":"ndarray", "shape":[210,160,3],"order":"C","dtype":"uint8","npyfile":"openaigym.trace.0.73364.ep000000000.bin","npyoff":0,"size":100800}],
+      "rewards":{"__type":"ndarray","shape":[1,0],"order":"C","dtype":"float64","npyfile":"openaigym.trace.0.73364.ep000000000.bin", "npyoff":100800,"size":0}
     },
     {
-      "actions":{ "__type":"ndarray","shape":[26],"order":"C","dtype":"int64","npyfile":"openaigym.trace.0.50832.ep000000005.bin","npyoff":512,"size":208},
-      "observations":{......
+      "actions":{"__type":"ndarray","shape":[4354],"order":"C","dtype":"int64", "npyfile":"openaigym.trace.0.73364.ep000000000.bin","npyoff":100800,"size":34832
+      },
+      "observations":[...
 ```
 ```
-{"batches": [{"first": 0, "len": 5, "fn": "openaigym.trace.0.50832.ep000000000.json"}, 
-{"first": 5, "len": 5, "fn": "openaigym.trace.0.50832.ep000000005.json"}]}
+{"batches": [{"first": 0, "len": 2, "fn": "openaigym.trace.0.73364.ep000000000.json"}, 
+{"first": 2, "len": 1, "fn": "openaigym.trace.0.73364.ep000000002.json"}]}
 ```
 ## Step 2
 - [ ] Autoencoder by Tensorflow
