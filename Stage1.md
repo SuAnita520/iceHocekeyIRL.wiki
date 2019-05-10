@@ -47,7 +47,8 @@ Got Json Trace (example):
 {"first": 2, "len": 1, "fn": "openaigym.trace.0.73364.ep000000002.json"}]}
 ```
 ## Step 2
-- [ ]  Encode state feature: image + attention(ROI pulse/which player) + Task(by auto-encoder)
+- [ ]  Activation Map:Grad-CAM
+
 
 ## Step 3
 - [ ] Display features clusters via t-SNE 
