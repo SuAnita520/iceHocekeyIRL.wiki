@@ -48,7 +48,8 @@ Got Json Trace (example):
 ```
 ## Step 2.1 Activation Map:Grad-CAM
 Construct a CNN
+[Ref](https://medium.com/@stepanulyanin/implementing-grad-cam-in-pytorch-ea0937c31e82)
 
-
+[REf2](http://www.hackevolve.com/where-cnn-is-looking-grad-cam/)
 ## Step 3
 - [ ] Display features clusters via t-SNE 
