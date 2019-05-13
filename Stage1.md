@@ -47,9 +47,13 @@ Got Json Trace (example):
 {"first": 2, "len": 1, "fn": "openaigym.trace.0.73364.ep000000002.json"}]}
 ```
 ## Step 2.1 Activation Map:Grad-CAM
-Construct a CNN
+Used pertained model: VGG19
+
 [Ref](https://medium.com/@stepanulyanin/implementing-grad-cam-in-pytorch-ea0937c31e82)
 
 [REf2](http://www.hackevolve.com/where-cnn-is-looking-grad-cam/)
+
+[VggLayers](https://au.mathworks.com/help/deeplearning/ref/vgg16.html;jsessionid=18dbbdad58a37c00641c807a9d67)
+
 ## Step 3
 - [ ] Display features clusters via t-SNE 
