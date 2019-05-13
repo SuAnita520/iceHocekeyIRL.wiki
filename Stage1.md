@@ -47,10 +47,10 @@ Got Json Trace (example):
 {"first": 2, "len": 1, "fn": "openaigym.trace.0.73364.ep000000002.json"}]}
 ```
 ## Step 2.1 Activation Map:Grad-CAM
-- [ ]Use Magnitude Least Square(MLS) to refine image frames and prepare for Step 2.2.
+- [ ] Use Magnitude Least Square(MLS) to refine image frames and prepare for Step 2.2.
 
 ## Step 2.2 Activation Map:Grad-CAM
-- [x]Used pertained model: VGG19 to get the gradient mask 
+- [x] Used pertained model: VGG19 to get the gradient mask 
 
 [Ref](https://medium.com/@stepanulyanin/implementing-grad-cam-in-pytorch-ea0937c31e82)
 
