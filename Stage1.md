@@ -50,7 +50,7 @@ Got Json Trace (example):
 - [ ] Use Magnitude Least Square(MLS) to refine image frames and prepare for Step 2.2.
 
 ## Step 2.2 Activation Map:Grad-CAM
-- [x] Used pertained model: VGG19 to get the gradient mask 
+- [x] Used pertained model: VGG19 to get the gradient mask (will train with attention)
 
 [Ref](https://medium.com/@stepanulyanin/implementing-grad-cam-in-pytorch-ea0937c31e82)
 
