@@ -47,7 +47,7 @@ Got Json Trace (example):
 {"first": 2, "len": 1, "fn": "openaigym.trace.0.73364.ep000000002.json"}]}
 ```
 ## Step 2.1 Preprocess video frames
-- [ ] Use Magnitude Least Square(MLS) to refine image frames and prepare for Step 2.2.
+- [ ] Crop, Resize, Normalise, reduce frames
 
 ## Step 2.2 Activation Map:Grad-CAM
 - [x] Used pertained model: VGG19 to get the gradient mask (will train with attention)
