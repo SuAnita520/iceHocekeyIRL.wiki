@@ -61,5 +61,6 @@ Got Json Trace (example):
 [VggLayers](https://au.mathworks.com/help/deeplearning/ref/vgg16.html;jsessionid=18dbbdad58a37c00641c807a9d67)
 
 <img src="https://github.com/Remosy/DropTheGame/blob/master/img/cam.jpg" >
+
 ## Step 3
 - [ ] Display features clusters via t-SNE 
