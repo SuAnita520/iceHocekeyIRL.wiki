@@ -1,12 +1,12 @@
 # Semester 1
 ### Pre-Process 1
 ### Pre-Process 2
-### GAIL
+### DQN
 
 # Winter Break
 ### Action Model
 ### OCR Model
-### DQN
+### GAIL
 ### Policy Optimisation: NEAT + TRPO
 
 # Semester 2
