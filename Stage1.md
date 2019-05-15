@@ -46,6 +46,8 @@ Got Json Trace (example):
 {"batches": [{"first": 0, "len": 2, "fn": "openaigym.trace.0.73364.ep000000000.json"}, 
 {"first": 2, "len": 1, "fn": "openaigym.trace.0.73364.ep000000002.json"}]}
 ```
+<img src="https://github.com/Remosy/DropTheGame/blob/master/img/replay.gif">
+
 ## Step 2.1 Preprocess video frames
 - [ ] Crop, Resize, Normalise, reduce frames
 
