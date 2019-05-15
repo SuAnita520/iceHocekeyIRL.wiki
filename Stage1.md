@@ -49,7 +49,7 @@ Got Json Trace (example):
 <img src="https://github.com/Remosy/DropTheGame/blob/master/img/replay.gif">
 
 ## Step 2.1 Preprocess video frames
-- [ ] Crop, Resize, Normalise, reduce frames
+- [x] Crop, Resize, Normalise, reduce frames(?)
 
 ## Step 2.2 Activation Map:Grad-CAM
 - [x] Used pertained model: VGG19 to get the gradient mask (will train with attention)
