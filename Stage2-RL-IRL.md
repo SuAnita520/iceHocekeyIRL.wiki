@@ -21,6 +21,7 @@ Fire, None
 
 
 # IRL
+## GAIL
 * Formulate IRL as a GAN problem: GAIL
 * To get an action in s(state) and in p(stochastic policy 𝛑):learn a reward function f
 * GAN's generator: policy 𝛑 (trained by forward RL)
@@ -32,3 +33,4 @@ Fire, None
 
 # RL
 * hierarchy imitation learning [Reference](https://sites.google.com/view/hierarchical-il-rl)
+## DQN
