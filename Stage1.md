@@ -62,5 +62,16 @@ Got Json Trace (example):
 
 <img src="https://github.com/Remosy/DropTheGame/blob/master/img/cam.jpg" >
 
+## Step 2.3 Multiple Objects Tracking
+ 
+[MOT OpenCV - easy](https://www.learnopencv.com/multitracker-multiple-object-tracking-using-opencv-c-python/)
+
+[Long-term SORT Tracking](https://arxiv.org/abs/1703.07402)
+
+[?? Atari](https://wulfebw.github.io/assets/CS221_Final_Paper.pdf)
+Track: 2 red players, 2 green players and 1 ball. 
+Get: temporal difference of players' position, distances between players, distances between ball and each players.
+
+
 ## Step 3
 - [ ] Display features clusters via t-SNE 
